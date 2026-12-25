@@ -1,6 +1,9 @@
 # ForgeLens
 
-An explainable forgery detector for UPI payment screenshots.
+**Early work: the forgery detector is not built yet.** Only phase 0 is done.
+
+- **Works today:** a tool that finds names, UPI IDs, phone numbers and emails in a screenshot and covers them with black boxes.
+- **Planned:** an explainable forgery detector for UPI payment screenshots.
 
 **ForgeLens raises suspicion. It never confirms a payment.**
 Only the receiver's bank or UPI app can confirm one.
