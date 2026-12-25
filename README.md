@@ -63,3 +63,7 @@ results/        run logs with env.json, gitignored
 - Adversarial testing of my own detector.
 - Same code on a CPU-only Mac and on GPUs.
 - Real screenshots are redacted; forged samples are never published.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
